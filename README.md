@@ -66,3 +66,9 @@ Zugangsdaten und Sessions werden nie angefasst. Vor jedem Push prueft ein Scan a
   dort ggf. `npm install` im jeweiligen Ordner ausführen.
 - **Nur Privates:** Arbeits- und Firmenbezogenes (z. B. Firmen-Pakete in `settings.json`) gehoert nicht in dieses Repo und wird nicht synchronisiert. `settings.json` hier ist bewusst die private Variante.
 - Nach dem Sync: pi neu starten, damit Settings/Extensions geladen werden.
+
+<!-- profile:begin (automatisch gepflegt von profile-sync, nicht von Hand ändern) -->
+---
+
+Built by [Ahmad Al Zoubi](https://profile.zoubicloud.com) · Platform, backend and cloud architect · [LinkedIn](https://linkedin.com/in/ahmad-al-zoubi-ai) · [GitHub](https://github.com/aazoubi)
+<!-- profile:end -->
