@@ -70,5 +70,5 @@ Zugangsdaten und Sessions werden nie angefasst. Vor jedem Push prueft ein Scan a
 <!-- profile:begin (automatisch gepflegt von profile-sync, nicht von Hand ändern) -->
 ---
 
-Built by [Ahmad Al Zoubi](https://profile.zoubicloud.com) · Platform, backend and cloud architect · [LinkedIn](https://linkedin.com/in/ahmad-al-zoubi-ai) · [GitHub](https://github.com/aazoubi)
+Built by [Ahmad Al Zoubi](https://profile.zoubicloud.com) · Platform, backend and cloud developer · [LinkedIn](https://linkedin.com/in/ahmad-al-zoubi-ai) · [GitHub](https://github.com/aazoubi)
 <!-- profile:end -->
